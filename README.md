@@ -218,3 +218,4 @@ docker-compose up -d
 
 ## 📄 Licença
 - Leandro Ruiz
+- A Licença MIT é uma das licenças de software livre e de código aberto mais simples e flexíveis que existem. A licença que você forneceu é um exemplo padrão dela. Essencialmente, ela dá a qualquer pessoa a liberdade de usar, modificar e distribuir o software, mesmo em projetos comerciais, desde que algumas condições mínimas sejam atendidas.
